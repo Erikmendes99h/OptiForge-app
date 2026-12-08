@@ -1,4 +1,4 @@
-# OptiForge-app
+# OptiForge
 Modern Windows Optimization and Maintenance Tool
 
 
